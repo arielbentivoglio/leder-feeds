@@ -2,7 +2,7 @@
  * cart-shipping-compact.js -- generado automaticamente por SyncPropio
  * (panel Modulos Custom > Carrito - Envio compacto)
  * No editar a mano: se pisa en la proxima publicacion desde el panel.
- * Generado: 2026-11-30 10:24:30
+ * Generado: 2026-11-30 10:38:33
  */
 (function () {
   "use strict";
@@ -285,6 +285,14 @@
     return !!wrap && getComputedStyle(wrap).display !== "none";
   }
 
+  // Tiendanube oculta #ajax-cart-submit-div (jQuery .hide() -> display:none)
+  // cuando la compra no esta habilitada, ej. monto minimo no alcanzado. En ese
+  // caso el footer no ofrece el boton: igual que el carrito original.
+  function checkoutHabilitado(modal) {
+    var div = modal.querySelector(SUBMIT_DIV);
+    return !!div && getComputedStyle(div).display !== "none";
+  }
+
   function aplicarFooter(modal) {
     var form = modal.querySelector("form");
     var footer = document.getElementById(FOOTER_ID);
@@ -308,7 +316,15 @@
       footer.querySelector(".ldr-cf-btn").addEventListener("click", function (ev) {
         ev.preventDefault();
         var real = modal.querySelector(SUBMIT_DIV + " input[type=submit], " + SUBMIT_DIV + " .btn-primary");
-        if (real && !real.disabled) real.click();
+        if (!real || real.disabled || !checkoutHabilitado(modal)) return;
+        // requestSubmit(real) y no real.click(): el form se envia con el boton
+        // nativo como "submitter" (mismo POST /comprar/ y misma validacion de
+        // Tiendanube, que escucha "submit" y mira e.submitter), pero sin un
+        // segundo click sintetico. Ese segundo click lo volvia a procesar el
+        // pixel de Meta (fbevents.js) y sumaba ~150 ms antes de salir al checkout.
+        var form = real.form;
+        if (form && typeof form.requestSubmit === "function") form.requestSubmit(real);
+        else real.click();
       });
       form.appendChild(footer);
     }
@@ -332,6 +348,9 @@
     if (sEl.innerHTML !== subHtml) sEl.innerHTML = subHtml;
     if (bEl.textContent !== btnTxt) bEl.textContent = btnTxt;
     if (bEl.disabled !== !!nativeInput.disabled) bEl.disabled = !!nativeInput.disabled;
+    var mostrarBtn = checkoutHabilitado(modal);
+    var dispBtn = mostrarBtn ? "" : "none";
+    if (bEl.style.display !== dispBtn) bEl.style.display = dispBtn;
   }
 
   // ─── Ciclo ──────────────────────────────────────────────────────────────
