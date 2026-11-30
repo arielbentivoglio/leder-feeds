@@ -1,7 +1,7 @@
 /**
  * hero-grilla.js — generado automaticamente por SyncPropio (Modulos Custom > Hero Grilla)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-11-26 13:05:35
+ * Generado: 2026-11-30 09:47:00
  */
 (function () {
   'use strict';
@@ -90,13 +90,13 @@
       },
       {
         "tipo": "producto",
-        "etiqueta": "Silla BKF Cuero Vacuno Crash Desarmable",
-        "link": "https://lederhd.com/productos/silla-bkf-cuero-vacuno-crash-desarmable/",
+        "etiqueta": "Silla BKF De Cuero Vacuno Vintage",
+        "link": "https://lederhd.com/productos/silla-bkf-de-cuero-vacuno-vintage-desarmable/",
         "nueva_pestana": false,
-        "precio": 599990.0,
-        "tachado": 666655.0,
-        "img": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/sillon-bkf_3017-6da2d969dc10aa23d317695421023745-1024-1024.jpg",
-        "alt": "Silla BKF Cuero Vacuno Crash Desarmable",
+        "precio": 569990.0,
+        "tachado": 670576.0,
+        "img": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/bkd-vd-3491c63965a2fce33417709246995128-1024-1024.webp",
+        "alt": "Silla BKF De Cuero Vacuno Vintage Desarmable",
         "width": 0,
         "height": 0
       },
@@ -114,25 +114,25 @@
       },
       {
         "tipo": "producto",
-        "etiqueta": "Cartera Tote Luna De Cuero Vacuno - Blac",
-        "link": "https://lederhd.com/productos/cartera-tote-luna-de-cuero-vacuno-black/",
+        "etiqueta": "Cartera Tote Clara De Cuero Vacuno",
+        "link": "https://lederhd.com/productos/cartera-tote-clara-de-cuero-vacuno-black-irx28/",
         "nueva_pestana": false,
-        "precio": 249990.0,
-        "tachado": 357128.0,
-        "img": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/tote-luna-black-1-e1de36f17bb409546217832155096378-1024-1024.webp",
-        "alt": "Cartera Tote Luna De Cuero Vacuno - Black",
+        "precio": 239990.0,
+        "tachado": 342842.0,
+        "img": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/tote-clara-black-front-32478944d22b192ced17835209279341-1024-1024.jpg",
+        "alt": "Cartera Tote Clara De Cuero Vacuno - Black",
         "width": 0,
         "height": 0
       },
       {
         "tipo": "producto",
-        "etiqueta": "Mochila De Cuero Vacuno Andina - Dark Br",
-        "link": "https://lederhd.com/productos/mochila-andina-de-cuero-vacuno-dark-brown/",
+        "etiqueta": "Morral De Cuero Vacuno Daily",
+        "link": "https://lederhd.com/productos/morral-daily-de-cuero-vacuno-porta-notebook-black/",
         "nueva_pestana": false,
-        "precio": 319990.0,
-        "tachado": 355544.0,
-        "img": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/mochi-andina-ch-front-590058dc1294ca6f7d17831050688037-1024-1024.webp",
-        "alt": "Mochila De Cuero Vacuno Andina - Dark Brown",
+        "precio": 299990.0,
+        "tachado": 333322.0,
+        "img": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/morral-daily-black-1a70c27142abf5ac0617830908181973-1024-1024.webp",
+        "alt": "Morral De Cuero Vacuno Daily - Black",
         "width": 0,
         "height": 0
       },
