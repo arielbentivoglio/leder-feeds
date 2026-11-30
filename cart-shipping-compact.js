@@ -2,7 +2,7 @@
  * cart-shipping-compact.js -- generado automaticamente por SyncPropio
  * (panel Modulos Custom > Carrito - Envio compacto)
  * No editar a mano: se pisa en la proxima publicacion desde el panel.
- * Generado: 2026-11-30 10:06:46
+ * Generado: 2026-11-30 10:24:30
  */
 (function () {
   "use strict";
@@ -68,9 +68,14 @@
       "#" + FOOTER_ID + " .ldr-cf-sub:empty{display:none}" +
       "#" + FOOTER_ID + " .ldr-cf-btn{margin:10px 0 0!important;width:100%}" +
       // Con el footer prendido se ocultan el Total y el boton nativos. El boton
-      // queda en el DOM (oculto solo visualmente) porque el footer lo dispara.
+      // queda en el DOM (alto 0, en su lugar) porque el footer lo dispara.
+      // NO usar position:absolute: el div quedaba en su posicion "estatica" al
+      // fondo del contenido y estiraba el scroll del propio #modal-cart; en
+      // mobile, al deslizar, el drawer entero subia y dejaba blanco abajo.
       "#modal-cart.ldr-footer-on " + TOTAL_CONT + "{display:none!important}" +
-      "#modal-cart.ldr-footer-on " + SUBMIT_DIV + "{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;margin:0!important;padding:0!important}";
+      "#modal-cart.ldr-footer-on " + SUBMIT_DIV + "{position:static!important;height:0!important;overflow:hidden!important;margin:0!important;padding:0!important;border:0!important}" +
+      // El scroll queda dentro de la lista: no se "contagia" al drawer ni a la pagina.
+      "#modal-cart.ldr-footer-on .modal-body{overscroll-behavior:contain}";
     document.head.appendChild(st);
   }
 
