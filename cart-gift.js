@@ -2,7 +2,7 @@
  * LEDER — Carrito - Regalo (runtime)
  * Generado/publicado por carrito_regalo_panel.py — NO editar a mano, lo pisa
  * cada guardado del panel.
- * Generado: 2026-12-02 10:24:04
+ * Generado: 2026-12-02 10:35:08
  *
  * Agrega solo un producto de regalo al carrito cuando se cumple la regla
  * (monto minimo y/o producto/categoria disparador), lo bloquea (sin cantidad
@@ -367,7 +367,8 @@
           } else if (Date.now() - (t.ts || 0) > 6000) {
             t.verif = (t.verif || 0) + 1;
             if (t.verif >= 2) {
-              console.warn("[cart-gift] Tiendanube no esta descontando el regalo de la regla '" + r.nombre + "'. Revisar la promo nativa. Se saca el regalo.");
+              console.warn("[cart-gift] Tiendanube no esta descontando el regalo de la regla '" + r.nombre + "'. Revisar la promo nativa (Descuentos > Promociones). Se saca el regalo.");
+              if (esPrueba()) avisoPrueba("Tiendanube no descontó el regalo de \"" + r.nombre + "\": falta la promo nativa o está mal configurada. Se sacó el regalo.");
               r._sinPromo = true;
               quitar(r, linea, "sin promo");
             } else {
@@ -385,6 +386,17 @@
 
     renderBarra(barras, ls);
     actualizarPdp(ls, sub);
+  }
+
+  // Aviso visible solo en modo prueba (?ldr_test=1), para no tener que abrir
+  // la consola cuando algo no anda.
+  function avisoPrueba(txt) {
+    var d = document.createElement("div");
+    d.className = "ldr-gwp-testmsg";
+    d.textContent = "[Prueba regalo] " + txt;
+    d.setAttribute("style", "position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:10060;background:#3a2a0d;color:#f5d28a;border:1px solid #6b4c12;border-radius:8px;padding:10px 14px;font:13px/1.4 system-ui,sans-serif;max-width:92vw;box-shadow:0 6px 24px rgba(0,0,0,.25)");
+    document.body.appendChild(d);
+    setTimeout(function () { if (d.parentNode) d.parentNode.removeChild(d); }, 9000);
   }
 
   // ─── Linea del regalo: bloqueada + badge + selector de variante ──────────
@@ -489,6 +501,9 @@
     var visibles = items.filter(function (x) {
       if (x.ev.vacio) return false;
       if (x.r.barra === false) return false;
+      // Tiendanube no descuenta el regalo (promo nativa sin cargar o mal
+      // configurada): no se promete nada en el carrito.
+      if (x.r._sinPromo) return false;
       // reglas solo por producto: la barra aparece cuando el regalo ya esta
       if (!(x.r.condicion || {}).monto && !x.enCarrito) return false;
       return true;
@@ -627,6 +642,7 @@
     if (!pid) return null;
     var cands = reglasActivas().filter(function (r) {
       var p = r.pdp || {};
+      if (r._sinPromo) return false;
       if (p.mostrar === "no") return false;
       if ((r.regalos || []).some(function (g) { return String(g.product_id) === pid; })) return false;
       if (esDisparador(r, pid)) return true;
