@@ -2,7 +2,7 @@
  * LEDER — Carrito - Regalo (runtime)
  * Generado/publicado por carrito_regalo_panel.py — NO editar a mano, lo pisa
  * cada guardado del panel.
- * Generado: 2026-12-02 12:09:53
+ * Generado: 2026-12-02 12:25:28
  *
  * Agrega solo un producto de regalo al carrito cuando se cumple la regla
  * (monto minimo y/o producto/categoria disparador), lo bloquea (sin cantidad
@@ -72,7 +72,8 @@
     var th = c.thousands_separator || ".", dc = c.cents_separator || ",";
     var m = String(txt).replace(/ /g, " ").match(/[\d.,]+/);
     if (!m) return null;
-    var limpio = m[0].split(th).join("").replace(dc, ".");
+    var limpio = m[0].split(th).join("");
+    if (dc) limpio = limpio.replace(dc, ".");
     var n = parseFloat(limpio);
     return isNaN(n) ? null : n;
   }
@@ -302,7 +303,10 @@
     if (cerrar) cerrar.click();
     setTimeout(function () {
       var m = modal();
-      if (m && m.getAttribute("data-cart-open-type") === "show_cart" && !drawerVisible()) {
+      // Se abre el carrito sea cual sea el modo del theme (AR "show_cart",
+      // CL "show_notification"): ahi se elige el regalo. Solo pasa cuando el
+      // pop-up traia NUESTRO regalo; el resto de los agregados queda nativo.
+      if (m && !drawerVisible()) {
         var btns = document.querySelectorAll('[data-target="#modal-cart"]');
         for (var i = 0; i < btns.length; i++) {
           if (btns[i].offsetParent !== null) { btns[i].click(); break; }
