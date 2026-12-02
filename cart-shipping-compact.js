@@ -2,12 +2,12 @@
  * cart-shipping-compact.js -- generado automaticamente por SyncPropio
  * (panel Modulos Custom > Carrito - Envio compacto)
  * No editar a mano: se pisa en la proxima publicacion desde el panel.
- * Generado: 2026-11-30 10:38:33
+ * Generado: 2026-12-02 09:06:01
  */
 (function () {
   "use strict";
 
-  var CFG = {"modo": "prueba", "tiendas": ["ar"], "retiroDesplegable": true, "retiroAbiertoInicial": false, "textoResumen": "Desde {precio} · {opcion}", "colorResumen": "#1f6b3a", "ocultarRetirosCaros": true, "footerFijo": true, "footerSoloMobile": false};
+  var CFG = {"modo": "live", "tiendas": ["ar"], "retiroDesplegable": true, "retiroAbiertoInicial": false, "textoResumen": "Desde {precio} · {opcion}", "colorResumen": "#1f6b3a", "ocultarRetirosCaros": true, "footerFijo": true, "footerSoloMobile": false};
 
   // ─── Tienda / modo prueba ───────────────────────────────────────────────
   var STORE = (function () {
