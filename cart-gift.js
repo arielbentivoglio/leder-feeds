@@ -2,7 +2,7 @@
  * LEDER — Carrito - Regalo (runtime)
  * Generado/publicado por carrito_regalo_panel.py — NO editar a mano, lo pisa
  * cada guardado del panel.
- * Generado: 2026-12-02 12:01:09
+ * Generado: 2026-12-02 12:09:53
  *
  * Agrega solo un producto de regalo al carrito cuando se cumple la regla
  * (monto minimo y/o producto/categoria disparador), lo bloquea (sin cantidad
@@ -16,7 +16,7 @@
 (function () {
   "use strict";
 
-  var CFG = /*__GWP_CFG__*/ {"modo": "prueba", "reglas": [{"id": "regalo-billetera-carteras", "nombre": "Regalo billetera carteras", "activo": true, "store": "ar", "condicion": {"monto": 199990.0, "productos": ["353622622"], "productos_categoria": [], "handles": [], "logica": "y"}, "regalos": [{"product_id": 354073893, "nombre": "Billetera De Cuero Vacuno - Astor", "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_2_2026-07-06-90b6fbd8135f9e4ba217833551266582-1024-1024.webp", "url": "https://lederhd.com/productos/billetera-de-cuero-vacuno-modelo-astor-zf8i5/", "precio": 64990.0, "variantes": [{"id": 1554321472, "valores": ["Suela"], "label": "Suela", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_3_2026-07-06-e090d22579a85b185017833551266919-1024-1024.webp"}, {"id": 1554321471, "valores": ["Habano"], "label": "Habano", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_2_2026-07-06-90b6fbd8135f9e4ba217833551266582-1024-1024.webp"}, {"id": 1554321473, "valores": ["Negro"], "label": "Negro", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_1_2026-07-06-4-9644492482c43b210417833551272839-1024-1024.webp"}, {"id": 1554321468, "valores": ["Azul"], "label": "Azul", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_1_2026-07-06-5-35bcd43ad10273216f17833551267758-1024-1024.webp"}], "sin_stock": false, "nombre_corto": ""}], "elegir_variante": true, "verificar": true, "promo_nombre": "Regalo Billetera con cierre", "textos": {"falta": "¡Te faltan {monto} para tu regalo!", "logrado": "¡Tu regalo ya está en el carrito!", "pendiente": "¡Te ganaste {regalo}! Elegí cuál querés:", "agregando": "¡Ganaste un regalo! Agregándolo al carrito…", "toast": "¡Tu regalo fue agregado!", "etiqueta": "Regalo", "gratis": "¡Gratis!", "elegi": "Elegí:", "pdp_producto": "Comprando este producto te llevás de regalo {regalo}", "pdp_monto": "En compras desde {umbral} te llevás de regalo {regalo}", "pdp_alcanza": "Sumando este producto te llevás de regalo {regalo}", "pdp_logrado": "Ya tenés tu regalo: {regalo}", "pdp_etiqueta": "Incluye regalo"}, "colores": {"acento": "#1a1a1a", "barra": "#2e9e5b", "fondo": "#f6f6f4"}, "pdp": {"mostrar": "disparadores", "anchor": "", "position": "prepend"}, "barra": true}]} /*__END_CFG__*/;
+  var CFG = /*__GWP_CFG__*/ {"modo": "prueba", "reglas": []} /*__END_CFG__*/;
 
   var MODAL = "#modal-cart";
   var LIST = ".js-ajax-cart-list";
