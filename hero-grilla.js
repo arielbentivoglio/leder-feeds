@@ -1,7 +1,7 @@
 /**
  * hero-grilla.js — generado automaticamente por SyncPropio (Modulos Custom > Hero Grilla)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-12-01 10:21:06
+ * Generado: 2026-12-02 10:08:13
  */
 (function () {
   'use strict';
@@ -102,13 +102,13 @@
       },
       {
         "tipo": "producto",
-        "etiqueta": "Canasta Matera De Cuero Vacuno",
-        "link": "https://lederhd.com/productos/canasta-matera-de-cuero-vacuno/",
+        "etiqueta": "Combo Travel Basic",
+        "link": "https://lederhd.com/productos/combo-travel-basic/",
         "nueva_pestana": false,
-        "precio": 89990.0,
-        "tachado": 112487.0,
-        "img": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/ambientada_matera_canasta_1_2026-10-20-9ab93aec1f662f5b4e17925012293925-1024-1024.webp",
-        "alt": "Canasta Matera De Cuero Vacuno",
+        "precio": 132990.0,
+        "tachado": 204980.0,
+        "img": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_1_2026-09-16-6-e521dbe226a6bb3bda17895729158639-1024-1024.webp",
+        "alt": "Combo Travel Basic",
         "width": 0,
         "height": 0
       },
@@ -126,13 +126,13 @@
       },
       {
         "tipo": "producto",
-        "etiqueta": "Morral De Cuero Vacuno Daily",
-        "link": "https://lederhd.com/productos/morral-daily-de-cuero-vacuno-porta-notebook-black/",
+        "etiqueta": "Delantal Parrillero de Cuero Vacuno",
+        "link": "https://lederhd.com/productos/delantal-parrillero-de-cuero-vacuno/",
         "nueva_pestana": false,
-        "precio": 299990.0,
-        "tachado": 333322.0,
-        "img": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/morral-daily-black-1a70c27142abf5ac0617830908181973-1024-1024.webp",
-        "alt": "Morral De Cuero Vacuno Daily - Black",
+        "precio": 199990.0,
+        "tachado": 235282.0,
+        "img": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/delantal_5-e0ed244a8b69f50fa617696123110985-1024-1024.jpg",
+        "alt": "Delantal Parrillero de Cuero Vacuno",
         "width": 0,
         "height": 0
       },
