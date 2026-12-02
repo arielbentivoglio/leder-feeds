@@ -2,7 +2,7 @@
  * LEDER — Carrito - Regalo (runtime)
  * Generado/publicado por carrito_regalo_panel.py — NO editar a mano, lo pisa
  * cada guardado del panel.
- * Generado: 2026-12-02 10:54:41
+ * Generado: 2026-12-02 11:01:11
  *
  * Agrega solo un producto de regalo al carrito cuando se cumple la regla
  * (monto minimo y/o producto/categoria disparador), lo bloquea (sin cantidad
@@ -516,7 +516,7 @@
 
       if (OCUPADO && ev.ok && !linea && necesitaOferta(r, ev) && !ofertaDe(regaloElegido(r).regalo.product_id) && !(t && t.pendiente)) ev.sinOferta = true;
       if (linea) decorarLinea(r, linea);
-      barras.push({ r: r, ev: ev, enCarrito: !!linea });
+      barras.push({ r: r, ev: ev, enCarrito: !!linea, linea: linea });
     });
 
     renderBarra(barras, ls);
@@ -653,6 +653,9 @@
       // configurada): no se promete nada en el carrito.
       if (x.r._sinPromo) return false;
       if (x.ev.ok && x.ev.sinOferta && !x.enCarrito) return false;
+      // Monto alcanzado pero falta el producto disparador ("las dos"): no hay
+      // nada que mostrar ("Te faltan $0" no tiene sentido).
+      if (!x.ev.ok && !(x.ev.falta > 0)) return false;
       // reglas solo por producto: la barra aparece cuando el regalo ya esta
       if (!(x.r.condicion || {}).monto && !x.enCarrito && !x.ev.pendiente) return false;
       return true;
@@ -699,6 +702,11 @@
     var el = regaloElegido(r);
     var reg = el.regalo;
     var monto = (r.condicion || {}).monto || 0;
+    var img = reg.imagen;
+    if (x.linea) {
+      var vv = (reg.variantes || []).filter(function (v) { return String(v.id) === x.linea.vid; })[0];
+      if (vv && vv.imagen) img = vv.imagen;
+    }
     var pct = monto > 0 && ev.base != null ? Math.min(100, Math.round(ev.base / monto * 100)) : 100;
     var logrado = ev.ok;
     var texto;
@@ -723,7 +731,7 @@
     return (
       '<div class="ldr-gwp-bar' + (logrado ? " is-ok" : "") + '" style="--gwp-ac:' + esc(col.acento || "#1a1a1a") + ";--gwp-bar:" + esc(col.barra || "#2e9e5b") + ";--gwp-bg:" + esc(col.fondo || "#f6f6f4") + '">' +
         '<div class="ldr-gwp-bar-row">' +
-          (reg.imagen ? '<img class="ldr-gwp-thumb" src="' + esc(reg.imagen) + '" alt="" loading="lazy">' : '<span class="ldr-gwp-ico">&#127873;</span>') +
+          (img ? '<img class="ldr-gwp-thumb" src="' + esc(img) + '" alt="" loading="lazy">' : '<span class="ldr-gwp-ico">&#127873;</span>') +
           '<div class="ldr-gwp-bar-body">' +
             '<div class="ldr-gwp-bar-txt">' + texto + "</div>" +
             (monto > 0 ? '<div class="ldr-gwp-track"><div class="ldr-gwp-fill" style="width:' + pct + '%"></div></div>' : "") +
