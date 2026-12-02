@@ -2,7 +2,7 @@
  * LEDER — Carrito - Regalo (runtime)
  * Generado/publicado por carrito_regalo_panel.py — NO editar a mano, lo pisa
  * cada guardado del panel.
- * Generado: 2026-12-02 11:01:11
+ * Generado: 2026-12-02 12:01:09
  *
  * Agrega solo un producto de regalo al carrito cuando se cumple la regla
  * (monto minimo y/o producto/categoria disparador), lo bloquea (sin cantidad
@@ -16,7 +16,7 @@
 (function () {
   "use strict";
 
-  var CFG = /*__GWP_CFG__*/ {"modo": "prueba", "reglas": [{"id": "regalo-billetera-carteras", "nombre": "Regalo billetera carteras", "activo": true, "store": "ar", "condicion": {"monto": 199990.0, "productos": ["353622622"], "productos_categoria": [], "handles": [], "logica": "y"}, "regalos": [{"product_id": 354073893, "nombre": "Billetera De Cuero Vacuno - Astor", "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_2_2026-07-06-90b6fbd8135f9e4ba217833551266582-1024-1024.webp", "url": "https://lederhd.com/productos/billetera-de-cuero-vacuno-modelo-astor-zf8i5/", "precio": 64990.0, "variantes": [{"id": 1554321472, "valores": ["Suela"], "label": "Suela", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_3_2026-07-06-e090d22579a85b185017833551266919-1024-1024.webp"}, {"id": 1554321471, "valores": ["Habano"], "label": "Habano", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_2_2026-07-06-90b6fbd8135f9e4ba217833551266582-1024-1024.webp"}, {"id": 1554321473, "valores": ["Negro"], "label": "Negro", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_1_2026-07-06-4-9644492482c43b210417833551272839-1024-1024.webp"}, {"id": 1554321468, "valores": ["Azul"], "label": "Azul", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_1_2026-07-06-5-35bcd43ad10273216f17833551267758-1024-1024.webp"}], "sin_stock": false, "nombre_corto": ""}], "elegir_variante": true, "verificar": true, "promo_nombre": "Regalo Billetera con cierre", "textos": {"falta": "¡Te faltan {monto} para tu regalo!", "logrado": "¡Tu regalo ya está en el carrito!", "pendiente": "¡Te ganaste {regalo}! Elegí cuál querés:", "agregando": "¡Ganaste un regalo! Agregándolo al carrito…", "toast": "¡Tu regalo fue agregado!", "etiqueta": "Regalo", "gratis": "¡Gratis!", "elegi": "Elegí:", "pdp_producto": "Comprando este producto te llevás de regalo {regalo}", "pdp_monto": "En compras desde {umbral} te llevás de regalo {regalo}", "pdp_alcanza": "Sumando este producto te llevás de regalo {regalo}", "pdp_logrado": "Ya tenés tu regalo: {regalo}"}, "colores": {"acento": "#1a1a1a", "barra": "#2e9e5b", "fondo": "#f6f6f4"}, "pdp": {"mostrar": "disparadores", "anchor": "", "position": "prepend"}, "barra": true}]} /*__END_CFG__*/;
+  var CFG = /*__GWP_CFG__*/ {"modo": "prueba", "reglas": [{"id": "regalo-billetera-carteras", "nombre": "Regalo billetera carteras", "activo": true, "store": "ar", "condicion": {"monto": 199990.0, "productos": ["353622622"], "productos_categoria": [], "handles": [], "logica": "y"}, "regalos": [{"product_id": 354073893, "nombre": "Billetera De Cuero Vacuno - Astor", "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_2_2026-07-06-90b6fbd8135f9e4ba217833551266582-1024-1024.webp", "url": "https://lederhd.com/productos/billetera-de-cuero-vacuno-modelo-astor-zf8i5/", "precio": 64990.0, "variantes": [{"id": 1554321472, "valores": ["Suela"], "label": "Suela", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_3_2026-07-06-e090d22579a85b185017833551266919-1024-1024.webp"}, {"id": 1554321471, "valores": ["Habano"], "label": "Habano", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_2_2026-07-06-90b6fbd8135f9e4ba217833551266582-1024-1024.webp"}, {"id": 1554321473, "valores": ["Negro"], "label": "Negro", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_1_2026-07-06-4-9644492482c43b210417833551272839-1024-1024.webp"}, {"id": 1554321468, "valores": ["Azul"], "label": "Azul", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_1_2026-07-06-5-35bcd43ad10273216f17833551267758-1024-1024.webp"}], "sin_stock": false, "nombre_corto": ""}], "elegir_variante": true, "verificar": true, "promo_nombre": "Regalo Billetera con cierre", "textos": {"falta": "¡Te faltan {monto} para tu regalo!", "logrado": "¡Tu regalo ya está en el carrito!", "pendiente": "¡Te ganaste {regalo}! Elegí cuál querés:", "agregando": "¡Ganaste un regalo! Agregándolo al carrito…", "toast": "¡Tu regalo fue agregado!", "etiqueta": "Regalo", "gratis": "¡Gratis!", "elegi": "Elegí:", "pdp_producto": "Comprando este producto te llevás de regalo {regalo}", "pdp_monto": "En compras desde {umbral} te llevás de regalo {regalo}", "pdp_alcanza": "Sumando este producto te llevás de regalo {regalo}", "pdp_logrado": "Ya tenés tu regalo: {regalo}", "pdp_etiqueta": "Incluye regalo"}, "colores": {"acento": "#1a1a1a", "barra": "#2e9e5b", "fondo": "#f6f6f4"}, "pdp": {"mostrar": "disparadores", "anchor": "", "position": "prepend"}, "barra": true}]} /*__END_CFG__*/;
 
   var MODAL = "#modal-cart";
   var LIST = ".js-ajax-cart-list";
@@ -829,10 +829,84 @@
 
   var PDP_ID = "ldr-gwp-pdp";
 
+  // ─── Ficha en mobile: etiqueta sobre la foto + tira sobre la barra fija ───
+  var TAG_ID = "ldr-gwp-photo-tag";
+  var STRIP_ID = "ldr-gwp-strip";
+  var MQ_MOBILE = window.matchMedia ? window.matchMedia("(max-width: 767px)") : null;
+  function esMobile() { return !!(MQ_MOBILE && MQ_MOBILE.matches); }
+
+  function quitarId(id) {
+    var e = document.getElementById(id);
+    if (e && e.parentNode) e.parentNode.removeChild(e);
+  }
+
+  function extrasPdp(r, texto, reg, disparador) {
+    var p = (r && r.pdp) || {};
+    var col = (r && r.colores) || {};
+    var vars = "--gwp-ac:" + (col.acento || "#1a1a1a") + ";--gwp-bar:" + (col.barra || "#2e9e5b") + ";--gwp-bg:" + (col.fondo || "#f6f6f4");
+    // Etiqueta "Incluye regalo" sobre la galeria (solo productos disparadores)
+    if (r && esMobile() && p.etiqueta_foto !== false && disparador) {
+      var gal = document.querySelector("#single-product .product-images-slider") || document.querySelector(".product-images-slider");
+      var tag = document.getElementById(TAG_ID);
+      if (gal) {
+        if (!tag) {
+          tag = document.createElement("button");
+          tag.type = "button";
+          tag.id = TAG_ID;
+          tag.className = "ldr-gwp-photo-tag";
+          tag.addEventListener("click", function (ev) {
+            ev.preventDefault();
+            ev.stopPropagation();
+            var aviso = document.getElementById(PDP_ID);
+            if (aviso && aviso.scrollIntoView) aviso.scrollIntoView({ behavior: "smooth", block: "center" });
+          });
+        }
+        tag.setAttribute("style", vars);
+        var th = '<span aria-hidden="true">&#127873;</span>' + esc((r.textos || {}).pdp_etiqueta || "Incluye regalo");
+        if (tag.getAttribute("data-html") !== th) { tag.innerHTML = th; tag.setAttribute("data-html", th); }
+        if (tag.parentNode !== gal) gal.appendChild(tag);
+      }
+    } else quitarId(TAG_ID);
+    // Tira arriba de la barra fija "Agregar al carrito" (modulo Boton fijo)
+    var barra = document.querySelector(".ldr-satc");
+    if (r && esMobile() && p.tira_barra !== false && barra && texto) {
+      var st = document.getElementById(STRIP_ID);
+      if (!st) {
+        st = document.createElement("div");
+        st.id = STRIP_ID;
+        st.className = "ldr-gwp-strip";
+      }
+      st.setAttribute("style", vars);
+      var sh = (reg.imagen ? '<img src="' + esc(reg.imagen) + '" alt="" loading="lazy">' : "") +
+        '<span class="ldr-gwp-strip-txt">' + texto + '</span><span aria-hidden="true">&#127873;</span>';
+      if (st.getAttribute("data-html") !== sh) { st.innerHTML = sh; st.setAttribute("data-html", sh); }
+      if (st.parentNode !== barra || barra.firstElementChild !== st) barra.insertBefore(st, barra.firstChild);
+    } else quitarId(STRIP_ID);
+  }
+
+  // La barra fija la crea otro script (pdp-sticky-atc.js), a veces despues de
+  // este: se espera y se vuelve a poner la tira si esa barra se re-dibuja.
+  var _barraObs = null;
+  function vigilarBarraFija(intentos) {
+    intentos = intentos === undefined ? 40 : intentos;
+    var barra = document.querySelector(".ldr-satc");
+    if (!barra) {
+      if (intentos > 0) setTimeout(function () { vigilarBarraFija(intentos - 1); }, 250);
+      return;
+    }
+    if (_barraObs) return;
+    _barraObs = new MutationObserver(function () {
+      var f0 = barra.firstElementChild;
+      if (!document.getElementById(STRIP_ID) || !f0 || f0.id !== STRIP_ID) actualizarPdp();
+    });
+    _barraObs.observe(barra, { childList: true });
+    actualizarPdp();
+  }
+
   function actualizarPdp(ls, sub) {
     var r = pdpRegla();
     var el = document.getElementById(PDP_ID);
-    if (!r) { if (el) el.parentNode.removeChild(el); return; }
+    if (!r) { if (el) el.parentNode.removeChild(el); extrasPdp(null); return; }
     var pid = productoActual();
     var c = r.condicion || {}, tx = r.textos || {}, col = r.colores || {};
     var reg = regaloElegido(r).regalo;
@@ -848,8 +922,10 @@
       else if (conEste >= c.monto) texto = plantilla(tx.pdp_alcanza || "Sumando este producto te llevás de regalo {regalo}", { regalo: reg.nombre });
       else texto = plantilla(tx.pdp_monto || "En compras desde {umbral} te llevás de regalo {regalo}", { umbral: fmt(c.monto), regalo: reg.nombre, monto: fmt(c.monto - conEste) });
     } else {
+      extrasPdp(null);
       return;
     }
+    extrasPdp(r, texto, reg, disparador);
     var html = (reg.imagen ? '<img class="ldr-gwp-pdp-img" src="' + esc(reg.imagen) + '" alt="" loading="lazy">' : '<span class="ldr-gwp-ico">&#127873;</span>') +
       '<div class="ldr-gwp-pdp-txt">' + texto + "</div>";
     if (!el) {
@@ -927,6 +1003,12 @@
       ".ldr-gwp-pdp{display:flex;align-items:center;gap:10px;background:var(--gwp-bg);border-radius:8px;padding:10px 12px;margin:0 0 12px;font-size:13px;line-height:1.4;color:var(--gwp-ac)}" +
       ".ldr-gwp-pdp-img{width:40px;height:40px;object-fit:cover;border-radius:6px;flex:0 0 40px;background:#fff}" +
       ".ldr-gwp-pdp-txt b{font-weight:700}" +
+      ".ldr-gwp-photo-tag{position:absolute;left:12px;bottom:12px;z-index:3;display:inline-flex;align-items:center;gap:5px;font:inherit;font-size:12px;font-weight:600;line-height:1;color:var(--gwp-bar);background:#fff;border:1px solid var(--gwp-bar);border-radius:16px;padding:6px 11px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.12)}" +
+      ".ldr-gwp-strip{display:flex;align-items:center;gap:8px;padding:6px 14px;background:var(--gwp-bg);color:var(--gwp-ac);font-size:12px;line-height:1.3;border-bottom:1px solid rgba(0,0,0,.06)}" +
+      ".ldr-gwp-strip img{width:26px;height:26px;object-fit:cover;border-radius:5px;flex:0 0 26px;background:#fff}" +
+      ".ldr-gwp-strip-txt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}" +
+      ".ldr-gwp-strip-txt b{font-weight:700}" +
+      "@media (min-width:768px){.ldr-gwp-photo-tag,.ldr-gwp-strip{display:none!important}}" +
       /* toast */
       ".ldr-gwp-toast{position:fixed;left:16px;bottom:calc(16px + var(--ldr-satc-h, 0px));z-index:10050;display:flex;align-items:center;gap:10px;background:#fff;color:#1a1a1a;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 14px 10px 10px;max-width:calc(100vw - 96px);font-size:13px;opacity:0;transform:translateY(12px);transition:opacity .25s,transform .25s;pointer-events:none}" +
       ".ldr-gwp-toast.is-in{opacity:1;transform:none}" +
@@ -963,6 +1045,10 @@
     if (f) f.addEventListener("change", function () { setTimeout(function () { actualizarPdp(); }, 50); });
     engancharTheme();
     setTimeout(engancharTheme, 1500);
+    if (window.LS && LS.template === "product") {
+      vigilarBarraFija();
+      if (MQ_MOBILE && MQ_MOBILE.addEventListener) MQ_MOBILE.addEventListener("change", function () { actualizarPdp(); });
+    }
     procesar();
   }
 
