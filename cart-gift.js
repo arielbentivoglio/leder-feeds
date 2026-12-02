@@ -2,7 +2,7 @@
  * LEDER — Carrito - Regalo (runtime)
  * Generado/publicado por carrito_regalo_panel.py — NO editar a mano, lo pisa
  * cada guardado del panel.
- * Generado: 2026-12-02 10:35:08
+ * Generado: 2026-12-02 10:54:41
  *
  * Agrega solo un producto de regalo al carrito cuando se cumple la regla
  * (monto minimo y/o producto/categoria disparador), lo bloquea (sin cantidad
@@ -16,7 +16,7 @@
 (function () {
   "use strict";
 
-  var CFG = /*__GWP_CFG__*/ {"modo": "prueba", "reglas": [{"id": "regalo-billetera-carteras", "nombre": "Regalo billetera carteras", "activo": true, "store": "ar", "condicion": {"monto": 199990.0, "productos": ["353622622"], "productos_categoria": [], "handles": [], "logica": "y"}, "regalos": [{"product_id": 354073893, "nombre": "Billetera De Cuero Vacuno - Astor", "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_2_2026-07-06-90b6fbd8135f9e4ba217833551266582-1024-1024.webp", "url": "https://lederhd.com/productos/billetera-de-cuero-vacuno-modelo-astor-zf8i5/", "precio": 64990.0, "variantes": [{"id": 1554321472, "valores": ["Suela"], "label": "Suela", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_3_2026-07-06-e090d22579a85b185017833551266919-1024-1024.webp"}, {"id": 1554321471, "valores": ["Habano"], "label": "Habano", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_2_2026-07-06-90b6fbd8135f9e4ba217833551266582-1024-1024.webp"}, {"id": 1554321473, "valores": ["Negro"], "label": "Negro", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_1_2026-07-06-4-9644492482c43b210417833551272839-1024-1024.webp"}, {"id": 1554321468, "valores": ["Azul"], "label": "Azul", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_1_2026-07-06-5-35bcd43ad10273216f17833551267758-1024-1024.webp"}], "sin_stock": false, "nombre_corto": ""}], "elegir_variante": true, "verificar": true, "promo_nombre": "Regalo Billetera con cierre", "textos": {"falta": "¡Te faltan {monto} para tu regalo!", "logrado": "¡Tu regalo ya está en el carrito!", "toast": "¡Tu regalo fue agregado!", "etiqueta": "Regalo", "gratis": "¡Gratis!", "elegi": "Elegí:", "pdp_producto": "Comprando este producto te llevás de regalo {regalo}", "pdp_monto": "En compras desde {umbral} te llevás de regalo {regalo}", "pdp_alcanza": "Sumando este producto te llevás de regalo {regalo}", "pdp_logrado": "Ya tenés tu regalo: {regalo}"}, "colores": {"acento": "#1a1a1a", "barra": "#2e9e5b", "fondo": "#f6f6f4"}, "pdp": {"mostrar": "disparadores", "anchor": "", "position": "prepend"}, "barra": true}]} /*__END_CFG__*/;
+  var CFG = /*__GWP_CFG__*/ {"modo": "prueba", "reglas": [{"id": "regalo-billetera-carteras", "nombre": "Regalo billetera carteras", "activo": true, "store": "ar", "condicion": {"monto": 199990.0, "productos": ["353622622"], "productos_categoria": [], "handles": [], "logica": "y"}, "regalos": [{"product_id": 354073893, "nombre": "Billetera De Cuero Vacuno - Astor", "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_2_2026-07-06-90b6fbd8135f9e4ba217833551266582-1024-1024.webp", "url": "https://lederhd.com/productos/billetera-de-cuero-vacuno-modelo-astor-zf8i5/", "precio": 64990.0, "variantes": [{"id": 1554321472, "valores": ["Suela"], "label": "Suela", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_3_2026-07-06-e090d22579a85b185017833551266919-1024-1024.webp"}, {"id": 1554321471, "valores": ["Habano"], "label": "Habano", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_2_2026-07-06-90b6fbd8135f9e4ba217833551266582-1024-1024.webp"}, {"id": 1554321473, "valores": ["Negro"], "label": "Negro", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_1_2026-07-06-4-9644492482c43b210417833551272839-1024-1024.webp"}, {"id": 1554321468, "valores": ["Azul"], "label": "Azul", "disponible": true, "precio": 64990.0, "imagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/product_1_2026-07-06-5-35bcd43ad10273216f17833551267758-1024-1024.webp"}], "sin_stock": false, "nombre_corto": ""}], "elegir_variante": true, "verificar": true, "promo_nombre": "Regalo Billetera con cierre", "textos": {"falta": "¡Te faltan {monto} para tu regalo!", "logrado": "¡Tu regalo ya está en el carrito!", "pendiente": "¡Te ganaste {regalo}! Elegí cuál querés:", "agregando": "¡Ganaste un regalo! Agregándolo al carrito…", "toast": "¡Tu regalo fue agregado!", "etiqueta": "Regalo", "gratis": "¡Gratis!", "elegi": "Elegí:", "pdp_producto": "Comprando este producto te llevás de regalo {regalo}", "pdp_monto": "En compras desde {umbral} te llevás de regalo {regalo}", "pdp_alcanza": "Sumando este producto te llevás de regalo {regalo}", "pdp_logrado": "Ya tenés tu regalo: {regalo}"}, "colores": {"acento": "#1a1a1a", "barra": "#2e9e5b", "fondo": "#f6f6f4"}, "pdp": {"mostrar": "disparadores", "anchor": "", "position": "prepend"}, "barra": true}]} /*__END_CFG__*/;
 
   var MODAL = "#modal-cart";
   var LIST = ".js-ajax-cart-list";
@@ -235,7 +235,99 @@
     setTimeout(function () { cuandoLibre(fn, intentos - 1); }, 200);
   }
 
-  function agregar(r, regalo, variante) {
+  // ─── Cross selling nativo: oferta de un solo uso ─────────────────────────
+  // Tiendanube solo descuenta el producto sugerido si se agrega con el
+  // cross_selling_promotion_id que manda en la respuesta de "agregar al
+  // carrito" del disparador (es la oferta que muestra en su pop-up). El id
+  // cambia en cada agregado del disparador y se consume al usarlo: no sirve
+  // para quitar y volver a agregar (probado en vivo 02-dic-2026).
+  var OFERTA_TTL = 2 * 24 * 3600 * 1000;
+
+  function ofertaDe(pid) {
+    var o = (ESTADO._ofertas || {})[String(pid)];
+    if (!o || Date.now() - o.ts > OFERTA_TTL) return null;
+    return o.id;
+  }
+
+  function guardarOferta(pid, id) {
+    ESTADO._ofertas = ESTADO._ofertas || {};
+    ESTADO._ofertas[String(pid)] = { id: String(id), ts: Date.now() };
+    guardarEstado(ESTADO);
+  }
+
+  function edadOferta(pid) {
+    var o = (ESTADO._ofertas || {})[String(pid)];
+    return o ? Date.now() - o.ts : Infinity;
+  }
+
+  function consumirOferta(pid) {
+    if (ESTADO._ofertas && ESTADO._ofertas[String(pid)]) {
+      delete ESTADO._ofertas[String(pid)];
+      guardarEstado(ESTADO);
+    }
+  }
+
+  function capturarOfertas(html) {
+    var out = [];
+    if (!html) return out;
+    var re = /js-cross-selling-container[\s\S]*?data-promotion-id="(\d+)"[\s\S]*?data-product-id="(\d+)"/g;
+    var m;
+    while ((m = re.exec(String(html))) !== null) {
+      guardarOferta(m[2], m[1]);
+      out.push(m[2]);
+    }
+    return out;
+  }
+
+  function esRegaloDeRegla(pid) {
+    return reglasActivas().some(function (r) {
+      return (r.regalos || []).some(function (g) { return String(g.product_id) === String(pid); });
+    });
+  }
+
+  // El pop-up nativo de cross selling ofreceria el mismo regalo que este
+  // script ya agrega solo: se cierra y se abre el carrito como siempre.
+  function suprimirPopupCross(pids, intentos) {
+    intentos = intentos === undefined ? 30 : intentos;
+    var pop = document.getElementById("js-cross-selling-modal");
+    var visible = pop && pop.classList.contains("modal-show");
+    var nuestro = visible && pids.some(function (pid) {
+      return pop.querySelector('.js-cross-selling-container[data-product-id="' + pid + '"]');
+    });
+    if (!nuestro) {
+      if (intentos > 0) setTimeout(function () { suprimirPopupCross(pids, intentos - 1); }, 50);
+      return;
+    }
+    var cerrar = pop.querySelector(".js-modal-close-private");
+    if (cerrar) cerrar.click();
+    setTimeout(function () {
+      var m = modal();
+      if (m && m.getAttribute("data-cart-open-type") === "show_cart" && !drawerVisible()) {
+        var btns = document.querySelectorAll('[data-target="#modal-cart"]');
+        for (var i = 0; i < btns.length; i++) {
+          if (btns[i].offsetParent !== null) { btns[i].click(); break; }
+        }
+      }
+      programar();
+    }, 250);
+  }
+
+  function engancharTheme() {
+    if (!window.LS || typeof LS.updateCartEnhanced !== "function" || LS.updateCartEnhanced.__ldrGwp) return;
+    var orig = LS.updateCartEnhanced;
+    var envuelta = function () {
+      var pids = [];
+      try { pids = capturarOfertas(arguments[5]); } catch (e) {}
+      var res = orig.apply(this, arguments);
+      var nuestros = pids.filter(esRegaloDeRegla);
+      if (nuestros.length) suprimirPopupCross(nuestros);
+      return res;
+    };
+    envuelta.__ldrGwp = true;
+    LS.updateCartEnhanced = envuelta;
+  }
+
+  function agregar(r, regalo, variante, oferta) {
     if (!window.LS || typeof LS.addToCartEnhanced !== "function") return;
     if (!puedeIntentar(r.id)) { log("demasiados intentos, pausa", r.id); return; }
     INTENTOS[r.id].push(Date.now());
@@ -246,6 +338,7 @@
     f.style.display = "none";
     f.className = "ldr-gwp-form";
     var html = '<input type="hidden" name="add_to_cart" value="' + esc(regalo.product_id) + '">';
+    if (oferta) html += '<input type="hidden" name="cross_selling_promotion_id" value="' + esc(oferta) + '">';
     (variante.valores || []).forEach(function (val, i) {
       html += '<input type="hidden" name="variation[' + i + ']" value="' + esc(val) + '">';
     });
@@ -262,12 +355,14 @@
     var noAbrir = function () {};
     try {
       var p = LS.addToCartEnhanced(f, null, null, null, undefined, abierto ? undefined : noAbrir, function () {
-        log("no se pudo agregar (stock?)", variante.id);
-        FALLIDOS[String(variante.id)] = true;
+        log("no se pudo agregar (stock u oferta vencida)", variante.id);
+        if (oferta) consumirOferta(regalo.product_id);
+        else FALLIDOS[String(variante.id)] = true;
         delete ESTADO[r.id];
         guardarEstado(ESTADO);
       });
       if (p && p.then) p.then(function () {
+        if (oferta) consumirOferta(regalo.product_id);
         avisoAgregado(r, regalo);
         setTimeout(liberar, 300);
       });
@@ -305,6 +400,16 @@
   function descuentoAplicado(r, linea) {
     if (linea.promo) return true;
     if (linea.total <= 0.01) return true;
+    // Cross selling: Tiendanube no pone etiqueta en la linea, agrega en los
+    // totales "Descuento en <nombre del producto>: -$X".
+    var m0 = modal();
+    var promos = m0 ? m0.querySelectorAll(".promotions-wrapper, .js-total-promotions") : [];
+    var regalo = (r.regalos || []).filter(function (g) { return String(g.product_id) === linea.pid; })[0];
+    var nom = regalo ? String(regalo.nombre || "").toLowerCase().trim() : "";
+    for (var i = 0; i < promos.length; i++) {
+      var tx = (promos[i].textContent || "").replace(/\s+/g, " ").toLowerCase();
+      if (nom && tx.indexOf(nom) !== -1) return true;
+    }
     var nombre = (r.promo_nombre || "").toLowerCase().trim();
     if (nombre) {
       var m = modal();
@@ -312,6 +417,19 @@
       if (txt.indexOf(nombre) !== -1) return true;
     }
     return false;
+  }
+
+  // Regla con disparador -> la cobra un Cross selling (necesita la oferta).
+  // Excepcion: "cualquiera" y se cumplio solo por monto -> Descuento en el
+  // carrito, sin oferta.
+  function necesitaOferta(r, ev) {
+    if (!disparadores(r).length && !((r.condicion || {}).handles || []).length) return false;
+    if ((r.condicion || {}).logica === "o" && ev.monto === true && !ev.prod) return false;
+    return true;
+  }
+
+  function preEleccion(r, regalo, oferta) {
+    return !!oferta && r.elegir_variante && variantesDisponibles(regalo).length > 1;
   }
 
   // ─── Render principal ─────────────────────────────────────────────────────
@@ -355,9 +473,25 @@
             guardarEstado(ESTADO);
             linea = sueltas[0];
           } else if (!sueltas.length) {
-            var excl = Object.keys(FALLIDOS);
-            var v = varianteInicial(el.regalo, excl, r.id);
-            if (v) agregar(r, el.regalo, v);
+            var oferta = ofertaDe(el.regalo.product_id);
+            if (necesitaOferta(r, ev) && !oferta) {
+              // Sin oferta de cross selling Tiendanube no lo descuenta: no se
+              // agrega (pasa si el disparador se sumo antes de este script).
+              ev.sinOferta = true;
+            } else if (preEleccion(r, el.regalo, oferta) && drawerVisible()) {
+              // El cliente elige la variante en la barra antes de agregarlo
+              // (la oferta de cross selling no se puede reusar para cambiarla).
+              // Si cierra el carrito sin elegir, se agrega la primera.
+              ev.pendiente = true;
+            } else if (preEleccion(r, el.regalo, oferta) && edadOferta(el.regalo.product_id) < 2500) {
+              // Recien agregado el disparador: el carrito se esta abriendo.
+              ev.pendiente = true;
+              setTimeout(programar, 600);
+            } else {
+              var excl = Object.keys(FALLIDOS);
+              var v = varianteInicial(el.regalo, excl, r.id);
+              if (v) agregar(r, el.regalo, v, oferta);
+            }
           }
         } else if (!ev.ok && linea) {
           quitar(r, linea, "la regla ya no se cumple");
@@ -380,6 +514,7 @@
         }
       }
 
+      if (OCUPADO && ev.ok && !linea && necesitaOferta(r, ev) && !ofertaDe(regaloElegido(r).regalo.product_id) && !(t && t.pendiente)) ev.sinOferta = true;
       if (linea) decorarLinea(r, linea);
       barras.push({ r: r, ev: ev, enCarrito: !!linea });
     });
@@ -421,7 +556,9 @@
       q.textContent = "x1";
       qty.parentNode.insertBefore(q, qty);
     }
-    if (r.elegir_variante && regalo) {
+    // Con Cross selling la variante se elige antes de agregarlo (en la barra):
+    // la oferta no se puede reusar para cambiarla despues.
+    if (r.elegir_variante && regalo && !disparadores(r).length) {
       var vs = variantesDisponibles(regalo);
       var chips = el.querySelector(".ldr-gwp-vars");
       if (vs.length > 1) {
@@ -476,6 +613,17 @@
     setTimeout(function () { esperarSinLinea(item, intentos - 1, cb); }, 150);
   }
 
+  function elegirYAgregar(r, vid) {
+    var reg = regaloElegido(r).regalo;
+    var v = (reg.variantes || []).filter(function (x) { return String(x.id) === String(vid); })[0];
+    if (!v) return;
+    var t = ESTADO[r.id];
+    if (t && (t.item || t.pendiente)) return; // ya se agrego
+    ESTADO._var = ESTADO._var || {};
+    ESTADO._var[r.id + ":" + reg.product_id] = String(v.id);
+    agregar(r, reg, v, ofertaDe(reg.product_id));
+  }
+
   function cambiarRegalo(r, idx) {
     ESTADO._elegido = ESTADO._elegido || {};
     ESTADO._elegido[r.id] = idx;
@@ -504,8 +652,9 @@
       // Tiendanube no descuenta el regalo (promo nativa sin cargar o mal
       // configurada): no se promete nada en el carrito.
       if (x.r._sinPromo) return false;
+      if (x.ev.ok && x.ev.sinOferta && !x.enCarrito) return false;
       // reglas solo por producto: la barra aparece cuando el regalo ya esta
-      if (!(x.r.condicion || {}).monto && !x.enCarrito) return false;
+      if (!(x.r.condicion || {}).monto && !x.enCarrito && !x.ev.pendiente) return false;
       return true;
     });
     if (!list || !visibles.length) {
@@ -518,6 +667,15 @@
       actual.id = BAR_ID;
       actual.className = "ldr-gwp-bar-wrap";
       actual.addEventListener("click", function (ev) {
+        var pk = ev.target.closest ? ev.target.closest(".ldr-gwp-pick") : null;
+        if (pk) {
+          ev.preventDefault();
+          ev.stopPropagation();
+          pk.classList.add("is-sel");
+          var rp = reglasActivas().filter(function (x) { return x.id === pk.getAttribute("data-rid"); })[0];
+          if (rp) cuandoLibre(function () { elegirYAgregar(rp, pk.getAttribute("data-vid")); });
+          return;
+        }
         var b = ev.target.closest ? ev.target.closest(".ldr-gwp-opt") : null;
         if (!b) return;
         ev.preventDefault();
@@ -544,8 +702,15 @@
     var pct = monto > 0 && ev.base != null ? Math.min(100, Math.round(ev.base / monto * 100)) : 100;
     var logrado = ev.ok;
     var texto;
+    var elegir = "";
     if (logrado && x.enCarrito) texto = plantilla(tx.logrado || "¡Tu regalo ya está en el carrito!", { regalo: reg.nombre });
-    else if (logrado) texto = plantilla(tx.logrado || "¡Tu regalo ya está en el carrito!", { regalo: reg.nombre });
+    else if (logrado && ev.pendiente) {
+      texto = plantilla(tx.pendiente || "¡Te ganaste {regalo}! Elegí cuál querés:", { regalo: reg.nombre });
+      elegir = '<div class="ldr-gwp-vars ldr-gwp-pick-wrap">' + variantesDisponibles(reg).map(function (v) {
+        return '<button type="button" class="ldr-gwp-var ldr-gwp-pick" data-rid="' + esc(r.id) + '" data-vid="' + esc(v.id) + '">' + esc(v.label) + "</button>";
+      }).join("") + "</div>";
+    }
+    else if (logrado) texto = plantilla(tx.agregando || "¡Ganaste un regalo! Agregándolo al carrito…", { regalo: reg.nombre });
     else texto = plantilla(tx.falta || "¡Te faltan {monto} para tu regalo!", { monto: fmt(ev.falta), regalo: reg.nombre });
     var opciones = "";
     if ((r.regalos || []).length > 1) {
@@ -563,6 +728,7 @@
             '<div class="ldr-gwp-bar-txt">' + texto + "</div>" +
             (monto > 0 ? '<div class="ldr-gwp-track"><div class="ldr-gwp-fill" style="width:' + pct + '%"></div></div>' : "") +
             '<div class="ldr-gwp-bar-name">' + esc(reg.nombre) + "</div>" +
+            elegir +
           "</div>" +
         "</div>" +
         opciones +
@@ -782,8 +948,13 @@
         return;
       }
     }).observe(m, { childList: true, subtree: true, characterData: true });
+    // Abrir/cerrar el drawer (clase del modal): al cerrarlo sin elegir la
+    // variante del regalo, procesar() lo agrega con la primera disponible.
+    new MutationObserver(function () { programar(); }).observe(m, { attributes: true, attributeFilter: ["class"] });
     var f = document.getElementById("product_form");
     if (f) f.addEventListener("change", function () { setTimeout(function () { actualizarPdp(); }, 50); });
+    engancharTheme();
+    setTimeout(engancharTheme, 1500);
     procesar();
   }
 
