@@ -2,7 +2,7 @@
  * cart-coupon.js -- generado automaticamente por SyncPropio
  * (panel Modulos Custom > Carrito - Cupon)
  * No editar a mano: se pisa en la proxima publicacion desde el panel.
- * Generado: 2026-12-04 11:06:47
+ * Generado: 2026-12-04 11:12:24
  */
 (function () {
   "use strict";
@@ -293,8 +293,18 @@
     return true;
   }
 
+  // Si el theme ya trae el campo de cupon nativo en el drawer (ej. leder.cl,
+  // o lederhd.com si se actualiza Brasilia y se activa la opcion), el modulo
+  // no hace nada: el carrito queda 100% nativo y no se duplica el campo.
+  function tieneCuponNativo(modal) {
+    var n = modal.querySelectorAll('[data-store="coupon-input"]');
+    for (var i = 0; i < n.length; i++) if (n[i].id !== BLOCK_ID) return true;
+    return false;
+  }
+
   function iniciar(intentos) {
     var modal = document.querySelector(MODAL);
+    if (modal && tieneCuponNativo(modal)) return;
     if (!modal || !insertar(modal)) {
       if ((intentos || 0) >= 40) return;
       setTimeout(function () { iniciar((intentos || 0) + 1); }, 150);
