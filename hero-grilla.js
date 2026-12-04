@@ -1,7 +1,7 @@
 /**
  * hero-grilla.js — generado automaticamente por SyncPropio (Modulos Custom > Hero Grilla)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-12-03 22:20:27
+ * Generado: 2026-12-03 22:31:35
  */
 (function () {
   'use strict';
@@ -22,7 +22,7 @@
     "ancho_completo": true,
     "titulo_destacado": "Carteras de Cuero",
     "titulo_resto": "que duran toda la vida",
-    "subtitulo": "Cuero que dura toda la vida.\nAPURATE ESTAMOS DESACTIVANDO LAS OFERTAS!",
+    "subtitulo": "ULTIMOS MINUTOS\nAPURATE ESTAMOS DESACTIVANDO LAS OFERTAS!",
     "titulo_tamano": 96,
     "texto_posicion": "izq",
     "boton_texto": "Ver Ofertas",
