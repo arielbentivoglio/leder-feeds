@@ -1,7 +1,7 @@
 /**
  * video-carousel.js — generado automaticamente por SyncPropio (panel de Carrusel de Videos)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-12-04 00:18:00
+ * Generado: 2026-12-04 09:41:50
  */
 (function () {
   'use strict';
@@ -309,11 +309,11 @@
         "linkTipo": "producto",
         "productoId": 353857136,
         "productoNombre": "Mochila De Cuero Vacuno Andina - Black",
-        "productoPrecio": "319990.00",
-        "productoPrecioTachado": "355544.00",
+        "productoPrecio": "349990.00",
+        "productoPrecioTachado": "349990.00",
         "productoImagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/mochila-andina-black-frente-e2111184bf5f1f9edb17831051827744-1024-1024.webp",
         "productoUrl": "https://lederhd.com/productos/mochila-andina-de-cuero-vacuno-black/",
-        "productoCuotasTexto": "6 cuotas sin interés de $53.331,67",
+        "productoCuotasTexto": "6 cuotas sin interés de $58.331,67",
         "categoriaNombre": "",
         "categoriaUrl": ""
       },
