@@ -2,12 +2,12 @@
  * cart-coupon.js -- generado automaticamente por SyncPropio
  * (panel Modulos Custom > Carrito - Cupon)
  * No editar a mano: se pisa en la proxima publicacion desde el panel.
- * Generado: 2026-12-04 11:02:37
+ * Generado: 2026-12-04 11:06:47
  */
 (function () {
   "use strict";
 
-  var CFG = {"modo": "prueba", "abierto": false, "tiendas": {"ar": {"activo": true, "textos": {"titulo": "¿Tenés un cupón de descuento?", "placeholder": "Código del cupón", "boton": "Aplicar", "quitar": "Quitar", "aplicado": "Cupón aplicado:", "error": "El cupón no es válido o no aplica a este carrito.", "fila": "Descuento cupón"}}, "cl": {"activo": false, "textos": {"titulo": "¿Tienes un cupón de descuento?", "placeholder": "Código del cupón", "boton": "Aplicar", "quitar": "Quitar", "aplicado": "Cupón aplicado:", "error": "El cupón no es válido o no aplica a este carrito.", "fila": "Descuento cupón"}}}};
+  var CFG = {"modo": "live", "abierto": false, "tiendas": {"ar": {"activo": true, "textos": {"titulo": "¿Tenés un cupón de descuento?", "placeholder": "Código del cupón", "boton": "Aplicar", "quitar": "Quitar", "aplicado": "Cupón aplicado:", "error": "El cupón no es válido o no aplica a este carrito.", "fila": "Descuento cupón"}}, "cl": {"activo": false, "textos": {"titulo": "¿Tienes un cupón de descuento?", "placeholder": "Código del cupón", "boton": "Aplicar", "quitar": "Quitar", "aplicado": "Cupón aplicado:", "error": "El cupón no es válido o no aplica a este carrito.", "fila": "Descuento cupón"}}}};
 
   // ─── Tienda / modo prueba ───────────────────────────────────────────────
   var STORE = (function () {
