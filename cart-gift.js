@@ -2,7 +2,7 @@
  * LEDER — Carrito - Regalo (runtime)
  * Generado/publicado por carrito_regalo_panel.py — NO editar a mano, lo pisa
  * cada guardado del panel.
- * Generado: 2026-12-04 12:35:52
+ * Generado: 2026-12-04 12:39:41
  *
  * Agrega solo un producto de regalo al carrito cuando se cumple la regla
  * (monto minimo y/o producto/categoria disparador), lo bloquea (sin cantidad
