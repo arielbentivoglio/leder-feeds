@@ -1,7 +1,7 @@
 /**
  * hero-grilla.js — generado automaticamente por SyncPropio (Modulos Custom > Hero Grilla)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-12-03 23:10:42
+ * Generado: 2026-12-04 00:18:04
  */
 (function () {
   'use strict';
