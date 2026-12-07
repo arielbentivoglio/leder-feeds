@@ -114,7 +114,9 @@
   "Atigrado Oscuro": { t: "i", u: "https://arielbentivoglio.github.io/leder-feeds/swatches/atigrado.webp" },
   "Rosa": { t: "s", c: "#FF69B4" },
   "Celeste": { t: "s", c: "#40cfff" },
-  "Azul": { t: "s", c: "#0b0656" }
+  "Azul": { t: "s", c: "#0b0656" },
+  "Gris": { t: "s", c: "#AAAAAA" },
+  "Café Oscuro": { t: "s", c: "#3E2A1E" }
   };
 
   var SZ = '16px';
