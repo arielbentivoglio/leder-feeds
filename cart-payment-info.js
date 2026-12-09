@@ -2,7 +2,7 @@
  * cart-payment-info.js -- generado automaticamente por SyncPropio
  * (panel Modulos Custom > Carrito - Medios de Pago)
  * No editar a mano: se pisa en la proxima publicacion desde el panel.
- * Generado: 2026-12-09 11:24:28
+ * Generado: 2026-12-09 11:50:18
  */
 (function () {
   "use strict";
@@ -145,6 +145,30 @@
     return parseArNumber(match[1]);
   }
 
+  // Monto que de verdad paga el cliente por los productos. El Subtotal del
+  // drawer suma el regalo a su precio de lista (Tiendanube lo descuenta con
+  // una promo nativa) y tampoco resta cupones, asi que las cuotas se calculan
+  // sobre Total - envio, y nunca por encima del Subtotal. Si algo no se puede
+  // leer, cae al Subtotal (el comportamiento de antes).
+  function getCartPayable(modal, subtotal) {
+    var totalEl = modal.querySelector(".js-cart-total");
+    var total = totalEl ? parseArNumber(totalEl.textContent) : null;
+    if (total === null || !(total > 0)) return subtotal;
+
+    var envio = 0;
+    var sel = modal.querySelector(".js-shipping-method:checked");
+    if (sel) {
+      var lab = sel.closest("label");
+      var gratis = !!(lab && /gratis/i.test(lab.textContent || ""));
+      var precio = parseFloat(sel.getAttribute("data-price"));
+      envio = (gratis || isNaN(precio)) ? 0 : precio;
+    }
+
+    var neto = Math.round((total - envio) * 100) / 100;
+    if (!(neto > 0)) return subtotal;
+    return Math.min(subtotal, neto);
+  }
+
   function renderCuotasTexto(subtotal) {
     var n = getCuotasTier(subtotal);
     if (!n) return null;
@@ -248,7 +272,7 @@
     if (!enLugar) anchor.insertAdjacentElement(pos, existing);
   }
 
-  function buildBlock(subtotal) {
+  function buildBlock(subtotal, pagable) {
     var items = [];
 
     if (RUNTIME.transferenciaActivo) {
@@ -261,7 +285,7 @@
       });
     }
 
-    var cuotasHtml = cuotasLine(subtotal);
+    var cuotasHtml = cuotasLine(pagable);
     if (cuotasHtml) {
       items.push({ tipo: "box", orden: RUNTIME.cuotasOrden, html: cuotasHtml });
     }
@@ -313,16 +337,21 @@
     var subtotal = getCartSubtotal(modal);
     if (subtotal === null) return;
 
-    updateExtraCuotasLine(modal, subtotal);
-    updateProgreso(modal, subtotal);
+    // Cuotas y aviso usan lo que paga el cliente; Transferencia y Envio gratis
+    // siguen con el Subtotal como antes.
+    var pagable = getCartPayable(modal, subtotal);
 
+    updateExtraCuotasLine(modal, pagable);
+    updateProgreso(modal, pagable);
+
+    var key = subtotal + "|" + pagable;
     var existing = document.getElementById(BLOCK_ID);
-    if (existing && subtotal === lastKey) return; // nada cambio, no reinsertar
+    if (existing && key === lastKey) return; // nada cambio, no reinsertar
     if (existing) existing.remove();
 
-    var block = buildBlock(subtotal);
+    var block = buildBlock(subtotal, pagable);
     if (block) anchor.insertAdjacentElement(INSERT_POSITION, block);
-    lastKey = subtotal;
+    lastKey = key;
   }
 
   function startObserver(modal) {
