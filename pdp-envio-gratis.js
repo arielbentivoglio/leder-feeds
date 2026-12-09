@@ -2,7 +2,7 @@
  * pdp-envio-gratis.js -- generado automaticamente por SyncPropio
  * (panel Modulos Custom > PDP - Envio gratis)
  * No editar a mano: se pisa en la proxima publicacion desde el panel.
- * Generado: 2026-11-27 14:56:13
+ * Generado: 2026-12-09 11:24:33
  */
 (function () {
   "use strict";
