@@ -2,12 +2,12 @@
  * cart-payment-info.js -- generado automaticamente por SyncPropio
  * (panel Modulos Custom > Carrito - Medios de Pago)
  * No editar a mano: se pisa en la proxima publicacion desde el panel.
- * Generado: 2026-12-09 11:50:18
+ * Generado: 2026-12-09 11:53:59
  */
 (function () {
   "use strict";
 
-  var RUNTIME = {"transferenciaActivo": false, "transferenciaOrden": 1, "descuentoPct": 15.0, "cuotasActivo": true, "cuotasOrden": 2, "cuotasTexto": "Hasta {n} cuotas sin interés de {monto}", "cuotasUbicacion": "bajo_total", "tramos": [{"umbral": 499990.0, "cuotas": 12}, {"umbral": 399990.0, "cuotas": 9}, {"umbral": 149990.0, "cuotas": 6}, {"umbral": 0.0, "cuotas": 3}], "progresoActivo": true, "progresoEstilo": "barra", "progresoModo": "maximo", "progresoTexto": "Te faltan {faltante} para [{n} cuotas sin interés]", "progresoMostrarLogrado": true, "progresoTextoLogrado": "¡Ya tenés [{n} cuotas sin interés]!", "progresoColorFondo": "#111111", "progresoColorTexto": "#ffffff", "progresoColorAcento": "#ffffff", "envioActivo": true, "envioOrden": 3, "envioUmbral": 99990.0, "envioTexto": "🚚  Envío GRATIS a CABA y GBA En compras superiores a $99.990 · Llega en 24hs hábiles"};
+  var RUNTIME = {"transferenciaActivo": false, "transferenciaOrden": 1, "descuentoPct": 15.0, "cuotasActivo": true, "cuotasOrden": 2, "cuotasTexto": "Hasta {n} cuotas sin interés de {monto}", "cuotasUbicacion": "bajo_total", "tramos": [{"umbral": 499990.0, "cuotas": 12}, {"umbral": 399990.0, "cuotas": 9}, {"umbral": 149990.0, "cuotas": 6}, {"umbral": 0.0, "cuotas": 3}], "progresoActivo": true, "progresoEstilo": "linea", "progresoModo": "maximo", "progresoTexto": "Sumá {faltante} y pagá en [{n} cuotas sin interés]", "progresoMostrarLogrado": true, "progresoTextoLogrado": "¡Ya tenés [{n} cuotas sin interés]!", "progresoColorFondo": "#ffffff", "progresoColorTexto": "#e2001a", "progresoColorAcento": "#e2001a", "envioActivo": true, "envioOrden": 3, "envioUmbral": 99990.0, "envioTexto": "🚚  Envío GRATIS a CABA y GBA En compras superiores a $99.990 · Llega en 24hs hábiles"};
 
   // Punto de anclaje/posicion real en el DOM del carrito. Para reubicar el
   // bloque (ej. antes del boton en vez de despues) alcanza con cambiar estas
