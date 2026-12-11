@@ -1,7 +1,7 @@
 /**
  * video-carousel.js — generado automaticamente por SyncPropio (panel de Carrusel de Videos)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-12-11 11:50:04
+ * Generado: 2026-12-11 11:52:02
  */
 (function () {
   'use strict';
