@@ -1,42 +1,11 @@
 /**
  * menu-resaltado.js - generado automaticamente por SyncPropio (Modulos Custom > Menu - Resaltados)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-11-26 12:41:44
+ * Generado: 2026-12-11 11:04:01
  */
 (function () {
   "use strict";
-  var ITEMS = [
-  {
-    "id": "black-friday",
-    "texto": "BLACK FRIDAY",
-    "stores": [
-      "ar"
-    ],
-    "dispositivos": "ambos",
-    "color": "#e10600",
-    "negrita": true,
-    "fondo": false,
-    "colorFondo": "#fde8e8",
-    "estilo": "color",
-    "imgSrc": "https://arielbentivoglio.github.io/leder-feeds/modules/menu-resaltado-black-friday/menu/20261126124142893621-black-friday-logo-negro.webp",
-    "imgAnchoDesktop": 140,
-    "imgAltoDesktop": 50,
-    "imgAltoMobile": 40,
-    "imgFondo": false,
-    "imgColorFondo": "#ffffff",
-    "pLabel": "",
-    "pFondo": "#111111",
-    "pColorTexto": "#ffffff",
-    "pPunto": "#1a2bff",
-    "pHover": "#1a2bff",
-    "pPulso": true,
-    "pSizeDesktop": 13,
-    "pSizeMobile": 12,
-    "ajusteY": 0,
-    "desde": null,
-    "hasta": null
-  }
-];
+  var ITEMS = [];
 
   var STORE = (function () {
     var h = location.hostname || "";
