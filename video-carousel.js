@@ -1,7 +1,7 @@
 /**
  * video-carousel.js — generado automaticamente por SyncPropio (panel de Carrusel de Videos)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-12-10 09:07:07
+ * Generado: 2026-12-11 11:50:04
  */
 (function () {
   'use strict';
@@ -241,11 +241,11 @@
         "linkTipo": "producto",
         "productoId": 353777968,
         "productoNombre": "Bolso De Cuero Vacuno Peak - Dark Brown",
-        "productoPrecio": "429990.00",
-        "productoPrecioTachado": "537488.00",
+        "productoPrecio": "519990.00",
+        "productoPrecioTachado": "649988.00",
         "productoImagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/bolso-peak-chocolate-1-planchar-d984489ea8e9e9ad3217830833620098-1024-1024.webp",
         "productoUrl": "https://lederhd.com/productos/bolso-de-viaje-peak-de-cuero-vacuno-dark-brown-1cfko/",
-        "productoCuotasTexto": "9 cuotas sin interés de $47.776,67",
+        "productoCuotasTexto": "12 cuotas sin interés de $43.332,50",
         "categoriaNombre": "",
         "categoriaUrl": ""
       },
