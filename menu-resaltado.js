@@ -1,7 +1,7 @@
 /**
  * menu-resaltado.js - generado automaticamente por SyncPropio (Modulos Custom > Menu - Resaltados)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-12-11 11:04:16
+ * Generado: 2026-12-11 11:05:12
  */
 (function () {
   "use strict";
@@ -17,7 +17,7 @@
     "negrita": true,
     "fondo": false,
     "colorFondo": "#fde8e8",
-    "estilo": "color",
+    "estilo": "pastilla",
     "imgSrc": "",
     "imgAnchoDesktop": 140,
     "imgAltoDesktop": 50,
@@ -25,14 +25,14 @@
     "imgFondo": false,
     "imgColorFondo": "#ffffff",
     "pLabel": "",
-    "pFondo": "#111111",
+    "pFondo": "#ff0000",
     "pColorTexto": "#ffffff",
-    "pPunto": "#1a2bff",
-    "pHover": "#1a2bff",
+    "pPunto": "#456f44",
+    "pHover": "#2a8802",
     "pPulso": true,
     "pSizeDesktop": 13,
     "pSizeMobile": 12,
-    "ajusteY": 0,
+    "ajusteY": -3,
     "desde": null,
     "hasta": null
   }
