@@ -2,7 +2,7 @@
  * LEDER — Carrito - Regalo (runtime)
  * Generado/publicado por carrito_regalo_panel.py — NO editar a mano, lo pisa
  * cada guardado del panel.
- * Generado: 2026-12-14 10:36:32
+ * Generado: 2026-12-14 14:10:43
  *
  * Agrega solo un producto de regalo al carrito cuando se cumple la regla
  * (monto minimo y/o producto/categoria disparador), lo bloquea (sin cantidad
@@ -927,6 +927,10 @@
       var base = ev.base || 0;
       var conEste = base + precioVarianteActual();
       if (ev.ok) texto = plantilla(tx.pdp_logrado || "Ya tenés tu regalo: {regalo}", { regalo: reg.nombre });
+      // Disparador que solo ya alcanza el monto (ej. una cartera de $199.990
+      // con umbral $199.990): es "comprando este producto", no "sumando".
+      else if (disparador && precioVarianteActual() >= c.monto)
+        texto = plantilla(tx.pdp_producto || "Comprando este producto te llevás de regalo {regalo}", { regalo: reg.nombre });
       else if (conEste >= c.monto) texto = plantilla(tx.pdp_alcanza || "Sumando este producto te llevás de regalo {regalo}", { regalo: reg.nombre });
       else texto = plantilla(tx.pdp_monto || "En compras desde {umbral} te llevás de regalo {regalo}", { umbral: fmt(c.monto), regalo: reg.nombre, monto: fmt(c.monto - conEste) });
     } else {
