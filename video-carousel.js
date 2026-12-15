@@ -1,7 +1,7 @@
 /**
  * video-carousel.js — generado automaticamente por SyncPropio (panel de Carrusel de Videos)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-12-11 11:52:02
+ * Generado: 2026-12-15 16:01:57
  */
 (function () {
   'use strict';
@@ -260,7 +260,7 @@
         "productoNombre": "Cuero De Oveja Pelo Largo Muflón Corderito - 80x45cm",
         "productoPrecio": "89990.00",
         "productoPrecioTachado": "112488.00",
-        "productoImagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/d_nq_np_2x_684830-mla107472903521_022026-f-86a33ed0b21035eb5917812686248661-1024-1024.jpg",
+        "productoImagen": "https://acdn-us.mitiendanube.com/stores/006/872/288/products/assistant_result_1_2026-12-15-2-ca13fc9a070b9a52cc17973609116028-1024-1024.jpg",
         "productoUrl": "https://lederhd.com/productos/cuero-de-oveja-muflon-corderito-colores-80x45cm/",
         "productoCuotasTexto": "3 cuotas sin interés de $29.996,67",
         "categoriaNombre": "",
