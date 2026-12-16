@@ -2,7 +2,7 @@
  * pdp-envio-gratis.js -- generado automaticamente por SyncPropio
  * (panel Modulos Custom > PDP - Envio gratis)
  * No editar a mano: se pisa en la proxima publicacion desde el panel.
- * Generado: 2026-12-09 11:54:04
+ * Generado: 2026-12-16 13:26:43
  */
 (function () {
   "use strict";
@@ -13,6 +13,7 @@
     "bg": "#f0f4e8",
     "borde": "#c8d9a0",
     "color": "#555555",
+    "negrita": true,
     "excepciones": [
       {
         "categoria": "muebles",
@@ -21,7 +22,8 @@
         "texto": "🚚  Envío GRATIS a CABA y GBA En compras superiores a $99.990",
         "bg": "#f0f4e8",
         "borde": "#c8d9a0",
-        "color": "#555555"
+        "color": "#555555",
+        "negrita": true
       }
     ]
   },
@@ -31,6 +33,7 @@
     "bg": "#f0f4e8",
     "borde": "#c8d9a0",
     "color": "#555555",
+    "negrita": false,
     "excepciones": [
       {
         "categoria": "producto-con-plazo-de-entrega",
@@ -39,7 +42,8 @@
         "texto": "⚠️  Producto a pedido vía importación. Entrega estimada: 30 a 45 días desde la compra",
         "bg": "#fdf6e3",
         "borde": "#e8c468",
-        "color": "#5c4a1a"
+        "color": "#5c4a1a",
+        "negrita": false
       }
     ]
   }
@@ -120,6 +124,7 @@
     div.style.cssText =
       "display:block;white-space:pre-line;border-radius:8px;padding:12px 14px;" +
       "margin-bottom:12px;font-size:13px;line-height:1.8;" +
+      ((m.negrita !== undefined ? m.negrita : c.negrita) ? "font-weight:700;" : "") +
       "background-color:" + (m.bg || c.bg) + ";" +
       "border:1px solid " + (m.borde || c.borde) + ";" +
       "color:" + (m.color || c.color) + ";";
