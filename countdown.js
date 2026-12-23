@@ -1,7 +1,7 @@
 /**
  * countdown.js — generado automaticamente por SyncPropio (panel de Countdown)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-12-21 12:43:39
+ * Generado: 2026-12-23 14:11:32
  */
 (function () {
   "use strict";
@@ -945,7 +945,7 @@
     "marginBottom": 0,
     "link": "https://lederhd.com/carteras-de-cuero/",
     "fechaInicio": "2026-12-21 10:00",
-    "fechaFin": "2026-12-22 00:00",
+    "fechaFin": "2026-12-24 00:00",
     "mostrarDias": false,
     "textoChico": {
       "texto": "",
