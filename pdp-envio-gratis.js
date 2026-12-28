@@ -2,7 +2,7 @@
  * pdp-envio-gratis.js -- generado automaticamente por SyncPropio
  * (panel Modulos Custom > PDP - Envio gratis)
  * No editar a mano: se pisa en la proxima publicacion desde el panel.
- * Generado: 2026-12-16 13:26:43
+ * Generado: 2026-12-28 16:18:30
  */
 (function () {
   "use strict";
@@ -20,6 +20,16 @@
         "tag": "",
         "ocultar": false,
         "texto": "🚚  Envío GRATIS a CABA y GBA En compras superiores a $99.990",
+        "bg": "#f0f4e8",
+        "borde": "#c8d9a0",
+        "color": "#555555",
+        "negrita": true
+      },
+      {
+        "categoria": "carteras",
+        "tag": "",
+        "ocultar": false,
+        "texto": "🚚  Envío GRATIS a todo el país · En CABA y GBA llega en 24hs hábiles",
         "bg": "#f0f4e8",
         "borde": "#c8d9a0",
         "color": "#555555",
