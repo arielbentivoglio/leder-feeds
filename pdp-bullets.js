@@ -1,7 +1,7 @@
 /**
  * pdp-bullets.js — generado automaticamente por SyncPropio (panel de Modulos Custom > Bullets)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-10-19 10:48:58
+ * Generado: 2026-12-28 09:25:32
  */
 (function () {
   "use strict";
@@ -2839,6 +2839,46 @@
     "iconSize": 18,
     "textSize": 13,
     "dividerWidth": 0.5,
+    "textBold": false,
+    "marginTop": 16,
+    "marginBottom": 16
+  },
+  {
+    "id": "almohadon-para-silla-de-cuero-de-oveja-pelo-corto-40x40cm",
+    "activo": true,
+    "stores": [
+      "ar"
+    ],
+    "alcance": {
+      "tipo": "producto",
+      "valores": [
+        "320038540"
+      ],
+      "labels": [
+        {
+          "id": "320038540",
+          "nombre": "Almohadón Para Silla De Cuero De Oveja Pelo Corto - 40x40cm"
+        }
+      ]
+    },
+    "anchor_selector": "#product_form",
+    "anchor_position": "before",
+    "anchorPositionDesktop": "before",
+    "anchorPositionMobile": "after",
+    "bullets": [
+      "Cuero genuino de oveja.",
+      "Lanar rasado natural.",
+      "Medida 40 x 40 cm.",
+      "Sin relleno.",
+      "Ideal para sillas de comedor y escritorio."
+    ],
+    "accent_color": "#a87c4f",
+    "text_color": "#1a1a1a",
+    "showDividers": true,
+    "dividerColor": "#e5e5e5",
+    "iconSize": 18,
+    "textSize": 13,
+    "dividerWidth": 1.5,
     "textBold": false,
     "marginTop": 16,
     "marginBottom": 16
