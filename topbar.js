@@ -1,7 +1,7 @@
 /**
  * topbar.js — generado automaticamente por SyncPropio (panel de Top Bar)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-11-11 13:28:43
+ * Generado: 2026-12-28 16:32:22
  */
 (function () {
   "use strict";
@@ -33,6 +33,7 @@
       "ar"
     ],
     "mensajes": [
+      "Envíos gratis a todo el país en CARTERAS",
       "Envíos gratis a CABA y GBA",
       "15% OFF por transferencia",
       "12 cuotas sin interés a partir de $ 499.990",
