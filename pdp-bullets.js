@@ -1,7 +1,7 @@
 /**
  * pdp-bullets.js — generado automaticamente por SyncPropio (panel de Modulos Custom > Bullets)
  * No editar a mano: los cambios se pisan en la proxima publicacion desde el panel.
- * Generado: 2026-12-28 09:25:32
+ * Generado: 2026-12-28 11:15:35
  */
 (function () {
   "use strict";
@@ -2129,45 +2129,6 @@
     "marginBottom": 16
   },
   {
-    "id": "almohadon-decorativo-de-cuero-vacuno-crash-30x60cm",
-    "activo": true,
-    "stores": [
-      "ar"
-    ],
-    "alcance": {
-      "tipo": "producto",
-      "valores": [
-        "367560311"
-      ],
-      "labels": [
-        {
-          "id": "367560311",
-          "nombre": "Almohadón Decorativo De Cuero Vacuno Crash - 30x60cm"
-        }
-      ]
-    },
-    "anchor_selector": "#product_form",
-    "anchor_position": "before",
-    "anchorPositionDesktop": "before",
-    "anchorPositionMobile": "after",
-    "bullets": [
-      "Cuero vacuno genuino Crash",
-      "Textura natural y efecto envejecido",
-      "Medida: 30 × 60 cm",
-      "Ideal para aportar carácter y calidez a tus espacios"
-    ],
-    "accent_color": "#1a1a1a",
-    "text_color": "#1a1a1a",
-    "showDividers": true,
-    "dividerColor": "#e5e5e5",
-    "iconSize": 18,
-    "textSize": 13,
-    "dividerWidth": 0.5,
-    "textBold": false,
-    "marginTop": 16,
-    "marginBottom": 16
-  },
-  {
     "id": "combo-travel-basic-neceser-billetera-slot",
     "activo": true,
     "stores": [
@@ -2871,6 +2832,46 @@
       "Medida 40 x 40 cm.",
       "Sin relleno.",
       "Ideal para sillas de comedor y escritorio."
+    ],
+    "accent_color": "#a87c4f",
+    "text_color": "#1a1a1a",
+    "showDividers": true,
+    "dividerColor": "#e5e5e5",
+    "iconSize": 18,
+    "textSize": 13,
+    "dividerWidth": 1.5,
+    "textBold": false,
+    "marginTop": 16,
+    "marginBottom": 16
+  },
+  {
+    "id": "almohadon-decorativo-de-cuero-vacuno-crash-30x60cm",
+    "activo": true,
+    "stores": [
+      "ar"
+    ],
+    "alcance": {
+      "tipo": "producto",
+      "valores": [
+        "367560311"
+      ],
+      "labels": [
+        {
+          "id": "367560311",
+          "nombre": "Almohadón Decorativo De Cuero Vacuno Crash - 30x60cm"
+        }
+      ]
+    },
+    "anchor_selector": "#product_form",
+    "anchor_position": "before",
+    "anchorPositionDesktop": "before",
+    "anchorPositionMobile": "after",
+    "bullets": [
+      "Cuero vacuno genuino",
+      "Textura crash natural.",
+      "Medidas: 30 x 60 cm.",
+      "Reverso de tela Panamá.",
+      "Relleno de vellón sintético."
     ],
     "accent_color": "#a87c4f",
     "text_color": "#1a1a1a",
