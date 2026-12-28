@@ -34,4 +34,4 @@ window.BADGES_CONFIG = (function () {
     return all;
   }
 })();
-(function(){var s=document.createElement('style');s.textContent="@media (max-width:767px){.hs-cucarda[data-badge=\"CARTERAS_IDS_AR\"]:not(.hs-cucarda-ribbon){zoom:0.75!important}}";document.head.appendChild(s);})();
+(function(){var s=document.createElement('style');s.textContent="@media (max-width:767px){.hs-cucarda[data-badge=\"ONE_OF_A_KIND_IDS_AR\"]:not(.hs-cucarda-ribbon){zoom:0.75!important}.hs-cucarda[data-badge=\"CARTERAS_IDS_AR\"]:not(.hs-cucarda-ribbon){zoom:0.75!important}}";document.head.appendChild(s);})();
